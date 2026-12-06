@@ -16,14 +16,14 @@ Jinhao Jing, Zheng Ma, Jinwei Liang, Qiannian Zhao, Shuang Chen, Jing Yang, Pray
 
 ## News
 
-- **2026.09.24** · GeoSym127K was selected for an oral presentation at NeurIPS 2026 in the **Evaluations and Datasets (ED) Track**.
+- **2026.09.24** · GeoSym127K was selected for an ![oral presentation](assets/oral-presentation.svg) at NeurIPS 2026 in the **Evaluations and Datasets (ED) Track**.
 - **2026.05.06** · The GeoSym127K preprint is available on [arXiv](https://arxiv.org/abs/2605.16371).
 
 ## Highlights
 
-- **Exact answers for shaded regions.** GeoSym matches a rendered region to the lines and arcs that bound it. The SymGT solver uses those boundaries to compute its area symbolically.
-- **Answer-verified reasoning data.** GeoSym-Instruct contains 55,577 chain-of-thought examples whose final answers were checked against the solver. The same symbolic comparison provides a reward for reinforcement learning.
-- **Diagram-dependent reasoning.** On MathVerse Vision-Only, fine-tuning Qwen3-VL-8B-Instruct on Entry examples raised accuracy from 38.32% to 60.53%.
+- **Exact answers for shaded regions.** GeoSym matches a rendered region to the lines and arcs that bound it. The ![SymGT](assets/symgt.svg) solver uses those boundaries to compute its area symbolically.
+- **Answer-verified reasoning data.** GeoSym-Instruct contains ![55,577](assets/verified-count.svg) chain-of-thought examples whose final answers were checked against the solver. The same symbolic comparison provides a reward for reinforcement learning.
+- **Diagram-dependent reasoning.** On MathVerse Vision-Only, fine-tuning Qwen3-VL-8B-Instruct on Entry examples raised accuracy from 38.32% to ![60.53%](assets/mathverse-accuracy.svg).
 
 ## Synthesis pipeline
 
