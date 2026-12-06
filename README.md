@@ -16,8 +16,8 @@ Jinhao Jing, Zheng Ma, Jinwei Liang, Qiannian Zhao, Shuang Chen, Jing Yang, Pray
 
 ## News
 
-- **NeurIPS 2026** · GeoSym127K was selected for an oral presentation in the **Evaluations and Datasets (ED) Track**.
-- **May 2026** · The GeoSym127K preprint is available on [arXiv](https://arxiv.org/abs/2605.16371).
+- **2026.09.24** · GeoSym127K was selected for an oral presentation in the **Evaluations and Datasets (ED) Track**.
+- **2026.05.06** · The GeoSym127K preprint is available on [arXiv](https://arxiv.org/abs/2605.16371).
 
 ## Highlights
 
