@@ -1,5 +1,5 @@
 <h1 align="center">GeoSym127K</h1>
-<p align="center"><strong>Scalable Symbolically-verifiable Synthesis for Multimodal Geometric Reasoning</strong><br>NeurIPS 2026 · Oral Presentation, Evaluations and Datasets (ED) Track</p>
+<p align="center"><strong>Scalable Symbolically-verifiable Synthesis for Multimodal Geometric Reasoning</strong><br><strong>NeurIPS 2026</strong> · Evaluations and Datasets (ED) Track · <img src="assets/oral-badge.svg" alt="Oral" width="47" height="20"></p>
 
 <p align="center"><a href="https://arxiv.org/abs/2605.16371">Paper</a> · <a href="https://huggingface.co/datasets/Tomie0506/GeoSym127K">Dataset</a> · <a href="#run-the-synthesis-engine">Quick start</a></p>
 
@@ -61,8 +61,8 @@ Supervised fine-tuning improved Qwen3-VL-8B-Instruct on tasks that depend on rea
 
 | Evaluation | Baseline | GeoSym training setting | After fine-tuning | Gain |
 | --- | ---: | --- | ---: | ---: |
-| MathVerse Vision-Only | 38.32% | Entry SFT | 60.53% | +22.21 percentage points |
-| WeMath | 55.33% | Hard SFT | 61.52% | +6.19 percentage points |
+| MathVerse Vision-Only | 38.32% | Entry SFT | 60.53% | **+22.21** percentage points |
+| WeMath | 55.33% | Hard SFT | 61.52% | **+6.19** percentage points |
 
 On Qwen2.5-VL-7B, GRPO on Entry examples reached an overall score of 44.99 with a Hard SFT checkpoint, compared with 42.60 when initialized from the base model. [Paper, Tables 5 and 6](https://arxiv.org/abs/2605.16371)
 
