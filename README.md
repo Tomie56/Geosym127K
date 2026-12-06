@@ -1,5 +1,5 @@
 <h1 align="center">GeoSym127K</h1>
-<p align="center"><strong>Scalable Symbolically-verifiable Synthesis for Multimodal Geometric Reasoning</strong><br><strong>NeurIPS 2026</strong> · Evaluations and Datasets (ED) Track · <img src="assets/oral-badge.svg" alt="Oral" width="47" height="20"></p>
+<p align="center"><strong>Scalable Symbolically-verifiable Synthesis for Multimodal Geometric Reasoning</strong><br><strong>NeurIPS 2026</strong> · Evaluations and Datasets (ED) Track · <strong>Oral</strong></p>
 
 <p align="center"><a href="https://arxiv.org/abs/2605.16371">Paper</a> · <a href="https://huggingface.co/datasets/Tomie0506/GeoSym127K">Dataset</a> · <a href="#run-the-synthesis-engine">Quick start</a></p>
 
@@ -16,14 +16,14 @@ Jinhao Jing, Zheng Ma, Jinwei Liang, Qiannian Zhao, Shuang Chen, Jing Yang, Pray
 
 ## News
 
-- **2026.09.24** · GeoSym127K was selected for an ![oral presentation](assets/oral-presentation.svg) at NeurIPS 2026 in the **Evaluations and Datasets (ED) Track**.
+- **2026.09.24** · GeoSym127K was selected for an $`\color{#CE4052}\textbf{oral presentation}`$ at NeurIPS 2026 in the **Evaluations and Datasets (ED) Track**.
 - **2026.05.06** · The GeoSym127K preprint is available on [arXiv](https://arxiv.org/abs/2605.16371).
 
 ## Highlights
 
-- **Exact answers for shaded regions.** GeoSym matches a rendered region to the lines and arcs that bound it. The ![SymGT](assets/symgt.svg) solver uses those boundaries to compute its area symbolically.
-- **Answer-verified reasoning data.** GeoSym-Instruct contains ![55,577](assets/verified-count.svg) chain-of-thought examples whose final answers were checked against the solver. The same symbolic comparison provides a reward for reinforcement learning.
-- **Diagram-dependent reasoning.** On MathVerse Vision-Only, fine-tuning Qwen3-VL-8B-Instruct on Entry examples raised accuracy from 38.32% to ![60.53%](assets/mathverse-accuracy.svg).
+- **Exact answers for shaded regions.** GeoSym matches a rendered region to the lines and arcs that bound it. The $`\color{#CE4052}\textbf{SymGT}`$ solver uses those boundaries to compute its area symbolically.
+- **Answer-verified reasoning data.** GeoSym-Instruct contains $`\color{#CE4052}\textbf{55,577}`$ chain-of-thought examples whose final answers were checked against the solver. The same symbolic comparison provides a reward for reinforcement learning.
+- **Diagram-dependent reasoning.** On MathVerse Vision-Only, fine-tuning Qwen3-VL-8B-Instruct on Entry examples raised accuracy from 38.32% to $`\color{#CE4052}\textbf{60.53\%}`$.
 
 ## Synthesis pipeline
 
